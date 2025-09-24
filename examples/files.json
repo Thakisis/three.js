@@ -294,6 +294,7 @@
 		"webgl_performance"
 	],
 	"webgpu (wip)": [
+		"webgpu_css_mixed_reflection",
 		"webgpu_animation_retargeting",
 		"webgpu_animation_retargeting_readyplayer",
 		"webgpu_backdrop",
